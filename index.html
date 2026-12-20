@@ -1,1 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hiko-A-Mon Japanese Restaurant</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f8f8;
+color:#222;
+}
+
+header{
+height:90vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+header h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+header p{
+font-size:22px;
+opacity:.9;
+}
+
+nav{
+position:sticky;
+top:0;
+background:#111;
+padding:18px;
+display:flex;
+justify-content:center;
+gap:30px;
+z-index:1000;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#d6001c;
+}
+
+.search{
+display:flex;
+justify-content:center;
+padding:35px;
+}
+
+.search input{
+width:90%;
+max-width:700px;
+padding:18px;
+font-size:18px;
+border-radius:40px;
+border:none;
+box-shadow:0 5px 20px rgba(0,0,0,.12);
+outline:none;
+}
+
+section{
+padding:60px 10%;
+}
+
+section h2{
+font-size:38px;
+margin-bottom:35px;
+color:#b10000;
+border-bottom:3px solid #b10000;
+display:inline-block;
+padding-bottom:10px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:22px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.25s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+font-size:22px;
+color:#111;
+}
+
+.card p{
+line-height:1.6;
+color:#555;
+}
+
+.price{
+color:#d6001c;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+text-align:center;
+margin-top:70px;
+}
+
+@media(max-width:700px){
+
+header h1{
+font-size:42px;
+}
+
+header p{
+font-size:18px;
+}
+
+nav{
+gap:15px;
+font-size:14px;
+}
+
+section{
+padding:40px 20px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div>
+
+<h1>🍣 Hiko-A-Mon</h1>
+
+<p>Authentic Japanese Cuisine</p>
+
+<br>
+
+<p>Scan • Browse • Enjoy</p>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#cold">Cold Appetizers</a>
+
+<a href="#hot">Hot Appetizers</a>
+
+<a href="#tempura">Tempura</a>
+
+<a href="#grill">Grilled</a>
+
+<a href="#salad">Salads</a>
+
+<a href="#rice">Rice & Noodles</a>
+
+<a href="#soup">Soup</a>
+
+<a href="#entree">Entrées</a>
+
+<a href="#dessert">Desserts</a>
+
+<a href="#rolls">Specialty Rolls</a>
+
+</nav>
+
+<div class="search">
+
+<input
+type="text"
+id="search"
+placeholder="Search the menu...">
+
+</div>
+
+<section id="cold">
+
+<h2>Cold Appetizers</h2>
+
+<div class="menu-grid">
+  <div class="card">
+<h3><span>Sunomono</span><span class="price">$6.95</span></h3>
+<p>Sliced cucumber with vinegar dressing.</p>
+</div>
+
+<div class="card">
+<h3><span>Seaweed Salad</span><span class="price">$6.95</span></h3>
+<p>Marinated seaweed salad.</p>
+</div>
+
+<div class="card">
+<h3><span>Tako Su</span><span class="price">$8.95</span></h3>
+<p>Octopus with cucumber in vinegar dressing.</p>
+</div>
+
+<div class="card">
+<h3><span>Seafood Sunomono</span><span class="price">$12.95</span></h3>
+<p>Assorted seafood with cucumber in vinegar dressing.</p>
+</div>
+
+<div class="card">
+<h3><span>Tuna Tataki</span><span class="price">$14.95</span></h3>
+<p>Thinly sliced seared tuna with ponzu sauce.</p>
+</div>
+
+<div class="card">
+<h3><span>Yellowtail Jalapeño</span><span class="price">$15.95</span></h3>
+<p>Yellowtail topped with fresh jalapeño and ponzu sauce.</p>
+</div>
+
+<div class="card">
+<h3><span>Sashimi Appetizer</span><span class="price">$15.95</span></h3>
+<p>Chef's selection of fresh sashimi.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="hot">
+
+<h2>Hot Appetizers</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3><span>Edamame</span><span class="price">$5.95</span></h3>
+<p>Steamed soybeans lightly salted.</p>
+</div>
+
+<div class="card">
+<h3><span>Gyoza</span><span class="price">$7.95</span></h3>
+<p>Pan-fried pork dumplings.</p>
+</div>
+
+<div class="card">
+<h3><span>Harumaki</span><span class="price">$6.95</span></h3>
+<p>Japanese vegetable spring rolls.</p>
+</div>
+
+<div class="card">
+<h3><span>Shumai</span><span class="price">$7.95</span></h3>
+<p>Steamed shrimp dumplings.</p>
+</div>
+
+<div class="card">
+<h3><span>Takoyaki</span><span class="price">$8.95</span></h3>
+<p>Japanese octopus balls topped with bonito flakes.</p>
+</div>
+
+<div class="card">
+<h3><span>Agedashi Tofu</span><span class="price">$8.95</span></h3>
+<p>Lightly fried tofu served in savory broth.</p>
+</div>
+
+<div class="card">
+<h3><span>Chicken Karaage</span><span class="price">$10.95</span></h3>
+<p>Japanese-style fried chicken with dipping sauce.</p>
+</div>
+
+<div class="card">
+<h3><span>Soft Shell Crab</span><span class="price">$13.95</span></h3>
+<p>Deep-fried soft shell crab served with ponzu sauce.</p>
+</div>
+
+<div class="card">
+<h3><span>Beef Negimaki</span><span class="price">$12.95</span></h3>
+<p>Thinly sliced beef rolled with scallions in teriyaki sauce.</p>
+</div>
+
+<div class="card">
+<h3><span>Hamachi Kama</span><span class="price">$15.95</span></h3>
+<p>Grilled yellowtail collar.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="tempura">
+
+<h2>Tempura</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3><span>Shrimp Tempura</span><span class="price">$11.95</span></h3>
+<p>Lightly battered shrimp served with tempura sauce.</p>
+</div>
+
+<div class="card">
+<h3><span>Vegetable Tempura</span><span class="price">$9.95</span></h3>
+<p>Assorted vegetables lightly battered and fried.</p>
+</div>
+
+<div class="card">
+<h3><span>Shrimp & Vegetable Tempura</span><span class="price">$13.95</span></h3>
+<p>Shrimp and vegetables served with tempura dipping sauce.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="grill">
+
+<h2>Grilled Items</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3><span>Chicken Yakitori</span><span class="price">$10.95</span></h3>
+<p>Grilled chicken skewers glazed with teriyaki sauce.</p>
+</div>
+
+<div class="card">
+<h3><span>Beef Kushiyaki</span><span class="price">$12.95</span></h3>
+<p>Grilled beef skewers.</p>
+</div>
+
+<div class="card">
+<h3><span>Salmon Kama</span><span class="price">$14.95</span></h3>
+<p>Grilled salmon collar seasoned with salt.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="salad">
+
+<h2>Salads</h2>
+
+<div class="menu-grid">
+  <div class="card">
+    <h3><span>House Salad</span><span class="price">$3.95</span></h3>
+    <p>Fresh mixed greens served with ginger dressing.</p>
+</div>
+
+<div class="card">
+    <h3><span>Avocado Salad</span><span class="price">$7.95</span></h3>
+    <p>Fresh avocado on mixed greens with ginger dressing.</p>
+</div>
+
+<div class="card">
+    <h3><span>Seaweed Salad</span><span class="price">$6.95</span></h3>
+    <p>Marinated seaweed salad.</p>
+</div>
+
+<div class="card">
+    <h3><span>Kani Salad</span><span class="price">$7.95</span></h3>
+    <p>Crab stick, cucumber, masago and spicy mayo.</p>
+</div>
+
+<div class="card">
+    <h3><span>Seafood Salad</span><span class="price">$12.95</span></h3>
+    <p>Mixed seafood served over fresh greens with house dressing.</p>
+</div>
+
+</div>
+</section>
+
+<section id="rice">
+
+<h2>Rice & Noodles</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+    <h3><span>Yakisoba</span><span class="price">$14.95</span></h3>
+    <p>Japanese stir-fried noodles with vegetables.</p>
+</div>
+
+<div class="card">
+    <h3><span>Chicken Yakisoba</span><span class="price">$16.95</span></h3>
+    <p>Stir-fried noodles with chicken and vegetables.</p>
+</div>
+
+<div class="card">
+    <h3><span>Beef Yakisoba</span><span class="price">$17.95</span></h3>
+    <p>Stir-fried noodles with beef and vegetables.</p>
+</div>
+
+<div class="card">
+    <h3><span>Shrimp Yakisoba</span><span class="price">$17.95</span></h3>
+    <p>Stir-fried noodles with shrimp and vegetables.</p>
+</div>
+
+<div class="card">
+    <h3><span>Seafood Yakisoba</span><span class="price">$18.95</span></h3>
+    <p>Stir-fried noodles with assorted seafood.</p>
+</div>
+
+<div class="card">
+    <h3><span>Vegetable Fried Rice</span><span class="price">$11.95</span></h3>
+    <p>Japanese fried rice with mixed vegetables.</p>
+</div>
+
+<div class="card">
+    <h3><span>Chicken Fried Rice</span><span class="price">$13.95</span></h3>
+    <p>Japanese fried rice with chicken.</p>
+</div>
+
+<div class="card">
+    <h3><span>Beef Fried Rice</span><span class="price">$14.95</span></h3>
+    <p>Japanese fried rice with beef.</p>
+</div>
+
+<div class="card">
+    <h3><span>Shrimp Fried Rice</span><span class="price">$14.95</span></h3>
+    <p>Japanese fried rice with shrimp.</p>
+</div>
+
+<div class="card">
+    <h3><span>Seafood Fried Rice</span><span class="price">$16.95</span></h3>
+    <p>Japanese fried rice with assorted seafood.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="soup">
+
+<h2>Soups</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+    <h3><span>Miso Soup</span><span class="price">$2.95</span></h3>
+    <p>Traditional soybean broth with tofu, seaweed and scallions.</p>
+</div>
+
+<div class="card">
+    <h3><span>Clear Soup</span><span class="price">$2.95</span></h3>
+    <p>Light Japanese broth with mushrooms and scallions.</p>
+</div>
+
+<div class="card">
+    <h3><span>Seafood Soup</span><span class="price">$8.95</span></h3>
+    <p>Savory broth with assorted seafood.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="entree">
+
+<h2>Entrées</h2>
+
+<div class="menu-grid">
+  <section id="entree">
+
+<h2>Entrées</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3>Your Choice of Fish & Sauce</h3>
+<p><strong>Choice of Fish:</strong><br>
+Chilean Sea Bass (Market Price)<br>
+Ahi Tuna <span class="price">$30</span><br>
+Ocean Tilapia <span class="price">$24</span><br>
+Yellowtail <span class="price">$25</span><br>
+Salmon <span class="price">$26</span><br>
+Salmon & Jumbo Shrimp <span class="price">$32</span><br>
+U10 Jumbo Shrimp (6 pc) <span class="price">$30</span><br>
+Catch of the Day (Market Price)
+</p>
+
+<br>
+
+<p><strong>Choice of Sauce:</strong><br>
+• Signature Woodford Reserve Teriyaki Sauce<br>
+• Sweet Chili Mango Salsa<br>
+• Spicy Ponzu
+</p>
+</div>
+
+<div class="card">
+<h3>Grilled Marinated Saikyo Miso Silver Cod <span class="price">$28</span></h3>
+<p>Grilled silver cod marinated in saikyo sweet miso.</p>
+</div>
+
+<div class="card">
+<h3>Chicken Teriyaki <span class="price">$19</span></h3>
+<p>Natural chicken breast char-grilled with teriyaki cabernet sauce.</p>
+</div>
+
+<div class="card">
+<h3>Beef Teriyaki <span class="price">$28</span></h3>
+<p>USDA Choice strip loin (12 oz), char-grilled with teriyaki cabernet sauce.</p>
+</div>
+
+<div class="card">
+<h3>Hiko-A-Mon Filet <span class="price">$38</span></h3>
+<p>8 oz Certified Angus center-cut filet on the char grill with a touch of teriyaki cabernet sauce.</p>
+</div>
+
+<div class="card">
+<h3>Signature Lamb Racks Asian Style <span class="price">$45</span></h3>
+<p>Char-grilled lamb racks with Asian Fuji apple sauce, served with sautéed seasonal vegetables.</p>
+</div>
+
+<div class="card">
+<h3>Surf & Turf <span class="price">Market Price</span></h3>
+<p>8 oz Certified Angus center-cut filet with lobster tail.</p>
+</div>
+
+<div class="card">
+<h3>Signature Pan Seared Duck <span class="price">$37</span></h3>
+<p>Pan-seared maple leaf farm duck breast with sansho (Japanese pepper) sauce.</p>
+</div>
+
+<div class="card">
+<h3>Tonkatsu – Black Berkshire Pork <span class="price">$20</span></h3>
+<p>Black Berkshire pork, panko breaded and deep fried, served with tonkatsu sauce and sliced cabbage.</p>
+</div>
+
+<div class="card">
+<h3>Signature Hiko-A-Mon Bento Box <span class="price">$30</span></h3>
+<p>Shrimp & vegetable tempura, sashimi, fried oyster, braised pork, and cucumber salad in a two-layer bento box.</p>
+</div>
+
+<div class="card">
+<h3>Grilled Vegetables <span class="price">$16</span></h3>
+<p>Grilled seasonal vegetables served with Japanese vinaigrette sauce.</p>
+</div>
+
+<div class="card">
+<h3>Tofu Steak <span class="price">$16</span></h3>
+<p>Pan-seared tofu with mushroom sauce.</p>
+</div>
+
+<div class="card">
+<h3>Teriyaki & Tempura Combination</h3>
+<p>
+Tempura + Chicken Teriyaki <span class="price">$24</span><br>
+Tempura + Beef Teriyaki <span class="price">$28</span><br>
+Tempura + Shrimp Teriyaki <span class="price">$28</span><br>
+Tempura + Salmon Teriyaki <span class="price">$30</span>
+</p>
+</div>
+
+<div class="card">
+<h3>Hibachi Combination</h3>
+<p>
+Double Chicken <span class="price">$20</span><br>
+Chicken & Shrimp <span class="price">$25</span><br>
+Chicken & Beef <span class="price">$28</span><br>
+Beef & Shrimp <span class="price">$30</span>
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="dessert">
+
+<h2>Desserts</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3>Chocolate Lovin' Spoon Cake <span class="price">$8</span></h3>
+<p>Rich chocolate pudding layered between moist dark chocolate cake.</p>
+</div>
+
+<div class="card">
+<h3>Mochi Ice Cream <span class="price">$6 (3 pcs)</span></h3>
+<p>Available in Chocolate, Mango, Strawberry, and Green Tea.</p>
+</div>
+
+<div class="card">
+<h3>Cheesecake Tortilla with Vanilla Ice Cream <span class="price">$11</span></h3>
+<p>Cheesecake with a tangy finish in flaky pastry tortilla, served with vanilla ice cream.</p>
+</div>
+
+<div class="card">
+<h3>Ice Cream <span class="price">$5.50 (2 scoops)</span></h3>
+<p>Available in Green Tea, Sweet Red Bean, and Vanilla.</p>
+</div>
+
+<div class="card">
+<h3>Sakura Mochi <span class="price">$6</span></h3>
+<p>Cherry blossom rice cakes surrounding sweet red bean paste, covered with a cherry leaf and paired with Japanese tea.</p>
+</div>
+
+<div class="card">
+<h3>Sasa Dango <span class="price">$6</span></h3>
+<p>Two yomogi (herb) rice cakes surrounding sweet red bean paste, covered with a bamboo leaf and paired with Japanese tea.</p>
+</div>
+
+</div>
+
+</section>
+  <section id="rolls">
+
+<h2>Specialty Rolls</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3>Jadda</h3>
+<p>Spicy crab and cucumber inside. Tuna, avocado, spicy mayo, and eel sauce on top.</p>
+</div>
+
+<div class="card">
+<h3>Angel Shrimp</h3>
+<p>Shrimp tempura and avocado in pink soy wrap. Topped with spicy mayo, eel sauce, and spicy crab.</p>
+</div>
+
+<div class="card">
+<h3>Blue Grass</h3>
+<p>Crab, cucumber, and avocado in soy wrapper. Topped with spicy tuna and served with special sauce.</p>
+</div>
+
+<div class="card">
+<h3>Calamari</h3>
+<p>Deep fried calamari, smelt egg, and cucumber with spicy mayo and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>California</h3>
+<p>Crab, cucumber, and avocado inside with fish eggs on top.</p>
+</div>
+
+<div class="card">
+<h3>Cardinals</h3>
+<p>Smoked salmon and cream cheese inside. Tuna on top with wasabi mayo and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Chicken Tempura</h3>
+<p>Chicken tempura and mango in soy wrapper with honey lemon sauce. (No Fish)</p>
+</div>
+
+<div class="card">
+<h3>Crunch Munch</h3>
+<p>Spicy crab inside. Cooked shrimp on top with tempura flakes and spicy mayo.</p>
+</div>
+
+<div class="card">
+<h3>Crunch Bourbon</h3>
+<p>Spicy crab, avocado, and cucumber inside. Eel on top with tempura flakes.</p>
+</div>
+
+<div class="card">
+<h3>Derby</h3>
+<p>Tempura lobster and cucumber inside. Spicy crab on top.</p>
+</div>
+
+<div class="card">
+<h3>Diablo</h3>
+<p>Shrimp tempura, avocado, cucumber, and lettuce in a red hot chili soy wrapper with eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Dragon</h3>
+<p>Eel and cucumber inside with avocado on top and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Emile's</h3>
+<p>Real Alaskan king crab and asparagus inside with tangy spicy sauce on top.</p>
+</div>
+
+<div class="card">
+<h3>Fire Scallop</h3>
+<p>Spicy crab inside with mint leaves, seared scallop, bonito flakes, scallions, spicy sauce, and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Fire Dragon</h3>
+<p>Dragon roll topped with avocado, spicy tuna, and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Futomaki</h3>
+<p>Cucumber, kampyo, eel, egg, shrimp, crab, and sweet fish powder.</p>
+</div>
+
+<div class="card">
+<h3>Holiday</h3>
+<p>Tuna, salmon, crab, shrimp, asparagus, avocado, cucumber, radish, and lettuce wrapped in rice paper (no rice). Served with special sauce.</p>
+</div>
+
+<div class="card">
+<h3>Hurricane</h3>
+<p>Crawfish and cucumber inside. Seared sea bass on top with hot sauce.</p>
+</div>
+
+<div class="card">
+<h3>Island</h3>
+<p>Crab and avocado inside. Mango and strawberry on top with honey lemon sauce.</p>
+</div>
+
+<div class="card">
+<h3>Jennifer</h3>
+<p>Crab and avocado inside. Spicy crab on top with tempura flakes, spicy mayo, and eel sauce.</p>
+</div>
+  <div class="card">
+<h3>Kentucky</h3>
+<p>Fried chicken, cream cheese, avocado, cucumber, topped with spicy mayo and eel sauce. (No Fish)</p>
+</div>
+
+<div class="card">
+<h3>Las Vegas</h3>
+<p>Spicy tuna and cucumber inside. Tuna, yellowtail, salmon, avocado, and tobiko on top with ponzu sauce.</p>
+</div>
+
+<div class="card">
+<h3>Lobster</h3>
+<p>Lobster tempura, cucumber, avocado inside. Topped with spicy crab, eel sauce, and spicy mayo.</p>
+</div>
+
+<div class="card">
+<h3>Made in Japan</h3>
+<p>Spicy tuna, cucumber, and avocado inside. Topped with escolar, jalapeño, and yuzu sauce.</p>
+</div>
+
+<div class="card">
+<h3>Manhattan</h3>
+<p>Shrimp tempura and cucumber inside. Topped with spicy tuna, avocado, and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Mississippi</h3>
+<p>Spicy crab and avocado inside. Topped with baked seafood mix and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>New Orleans</h3>
+<p>Crawfish, cucumber, avocado, topped with spicy mayo and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Ninja</h3>
+<p>Spicy tuna, cucumber, avocado inside. Topped with tuna, salmon, yellowtail, and special sauce.</p>
+</div>
+
+<div class="card">
+<h3>Pink Castle</h3>
+<p>Shrimp tempura, avocado, cucumber inside. Soy paper wrapped and topped with spicy crab.</p>
+</div>
+
+<div class="card">
+<h3>Philadelphia</h3>
+<p>Smoked salmon, cream cheese, and avocado.</p>
+</div>
+
+<div class="card">
+<h3>Rainbow</h3>
+<p>California roll topped with tuna, salmon, white fish, shrimp, avocado, and tobiko.</p>
+</div>
+
+<div class="card">
+<h3>Red Samurai</h3>
+<p>Spicy tuna inside. Topped with tuna, jalapeño, spicy mayo, and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Spider</h3>
+<p>Soft shell crab, cucumber, avocado, lettuce, and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Sunday Morning</h3>
+<p>Spicy crab inside. Topped with smoked salmon, avocado, spicy mayo, and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Sunset</h3>
+<p>California roll topped with salmon and lemon slices.</p>
+</div>
+
+<div class="card">
+<h3>Surf & Turf</h3>
+<p>Shrimp tempura inside. Topped with sliced steak, spicy mayo, and eel sauce.</p>
+</div>
+
+<div class="card">
+<h3>Tornado</h3>
+<p>Spicy tuna, cucumber, avocado inside. Topped with spicy crab and tempura flakes.</p>
+</div>
+
+<div class="card">
+<h3>Valentine's</h3>
+<p>Spicy crab and cucumber inside. Heart-shaped roll topped with tuna and salmon.</p>
+</div>
+
+<div class="card">
+<h3>Wasabi</h3>
+<p>Yellowtail, tuna, salmon, cucumber, avocado with wasabi sauce.</p>
+</div>
+
+<div class="card">
+<h3>Westport</h3>
+<p>Shrimp tempura and avocado inside. Topped with spicy crab, eel sauce, and crunchy flakes.</p>
+</div>
+
+</div>
+
+</section>
